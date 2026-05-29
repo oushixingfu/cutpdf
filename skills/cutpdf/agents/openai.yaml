@@ -1,0 +1,4 @@
+interface:
+  display_name: "CutPDF"
+  short_description: "Build and maintain a local PDF splitting exe"
+  default_prompt: "Use $cutpdf to rebuild or modify the CutPDF Windows PDF splitting tool."
